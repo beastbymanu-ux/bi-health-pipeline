@@ -1,0 +1,8 @@
+version: "3.9"
+services:
+  health-pipeline:
+    build: ./dashboard
+    container_name: health-dashboard
+    ports:
+      - "8511:8511"
+    restart: always
